@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_fertility_interaction",
+  "source_file": "HW6.sas",
+  "source_blob_sha": "07e43053cd4efa8adf8c3813d85cda2ae173272c",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Interaction-term regression (education*catholic) predicting municipality-level fertility, plus nested with/without-education model comparison. Mock 20-municipality inline sample matches the original Swiss-fertility-study layout."
+}

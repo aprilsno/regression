@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA chfl
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote chfl (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=chfl
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC UNIVARIATE
+NOTE: PROC SGPLOT data=chfl
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC CORR data=chfl
+
+NOTE: PROC SGPLOT data=chfl
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

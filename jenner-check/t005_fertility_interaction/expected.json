@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T17:52:24Z",
+  "_captured_run_id": "r_2f801ed8a7d046adaa3bfac92933050c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA fertility",
+    "NOTE: PROC CORR data=fertility",
+    "NOTE: PROC REG data=fertility"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,183 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q13_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is q13_y='1'    
+
+Ordered Value  q13_y     Total Frequency
+-------------  --------  ---------------
+            1  0                      15
+            2  1                      15
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                43.589                    43.905
+SC                 44.990                    46.707
+-2 Log L           41.589                    39.905
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      1.6842         1      0.1944
+Score                 1.6485         1      0.1992
+Wald                  1.5783         1      0.2090
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    0.2461          0.4279           0.3308      0.5652
+q13_x             1    0.4425          0.3523           1.5783      0.2090
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q13_x              1.557         0.780         3.105
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      61.8  Somers' D     0.240
+Percent Discordant      37.8  Gamma         0.241
+Percent Tied             0.4  Tau-a         0.124
+Pairs                    225  c             0.620
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q22_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is q22_y='1'    
+
+Ordered Value  q22_y     Total Frequency
+-------------  --------  ---------------
+            1  0                      23
+            2  1                       7
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                34.596                    34.428
+SC                 35.998                    37.230
+-2 Log L           32.596                    30.428
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      2.1684         1      0.1409
+Score                 2.1686         1      0.1409
+Wald                  2.0169         1      0.1556
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -1.1384          0.4498           6.4049      0.0114
+q22_x             1    0.5892          0.4149           2.0169      0.1556
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q22_x              1.803         0.799         4.065
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      67.1  Somers' D     0.348
+Percent Discordant      32.3  Gamma         0.350
+Percent Tied             0.6  Tau-a         0.129
+Pairs                    161  c             0.674
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.QUIZ       
+Response Variable          q41_y           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+    Probability modeled is q41_y='1'    
+
+Ordered Value  q41_y     Total Frequency
+-------------  --------  ---------------
+            1  0                      14
+            2  1                      16
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                43.455                    31.524
+SC                 44.857                    34.327
+-2 Log L           41.455                    27.524
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     13.9311         1      0.0002
+Score                12.0388         1      0.0005
+Wald                  8.5766         1      0.0034
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    0.3216          0.4871           0.4359      0.5091
+q41_x             1    1.4842          0.5068           8.5766      0.0034
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+q41_x              4.411         1.634        11.911
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      84.8  Somers' D     0.696
+Percent Discordant      15.2  Gamma         0.696
+Percent Tied             0.0  Tau-a         0.359
+Pairs                    224  c             0.848
+

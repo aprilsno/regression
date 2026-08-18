@@ -1,0 +1,133 @@
+                                         1. Univariate stats for woman's region
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+R_region      Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+EastChina             2     10.00            2        10.00
+NorthChina            6     30.00            8        40.00
+SouthChina           10     50.00           18        90.00
+WestChina             2     10.00           20       100.00
+                                         1. Univariate stats for woman's region
+
+                                          2. Univariate stats for woman's age
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  R_age
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       41.750000    Sum Observations          835.000000
+Std Deviation              10.759940    Variance                  115.776316
+Skewness                   -0.528060    Kurtosis                   -1.091753
+Uncorrected SS          37061.000000    Corrected SS             2199.750000
+Coeff Variation            25.772312    Std Error Mean              2.405996
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      41.750000  Std Deviation   10.759940
+Median    45.000000  Variance       115.776316
+Mode      26.000000  Range           32.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      23.000000
+1%          23.000000
+5%          23.500000
+10%         25.000000
+25% Q1      35.500000
+50% Median  45.000000
+75% Q3      51.000000
+90%         53.500000
+95%         54.500000
+99%         55.000000
+100% Max    55.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+23.000000         1  51.000000         7
+24.000000         2  52.000000        17
+26.000000         6  53.000000        10
+26.000000        20  54.000000        14
+35.000000         4  55.000000        15
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.35248    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+                                          2. Univariate stats for woman's age
+
+                                    3. Univariate stats for woman's education level
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+R_edu         Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+College               8     40.00            8        40.00
+Graduate              9     45.00           17        85.00
+HighSchool            3     15.00           20       100.00
+                                    3. Univariate stats for woman's education level
+
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            R_income  A_income
+--------  --------  --------
+R_income   1.00000   0.24678
+              .       0.2942
+A_income   0.24678   1.00000
+            0.2942      .
+                                    3. Univariate stats for woman's education level
+
+                                   Bivariate summary of woman's health and happiness
+
+                                                   The FREQ Procedure
+
+Table of R_health by R_happy
+
+Frequency
+Percent
+
+R_health  |   Content |     Happy | VeryHappy |      Total
+----------+-----------+-----------+-----------+-----------
+Excellent |         0 |         1 |         0 |          1
+          |      0.00 |      5.00 |      0.00 |       5.00
+----------+-----------+-----------+-----------+-----------
+Fair      |         2 |         3 |         4 |          9
+          |     10.00 |     15.00 |     20.00 |      45.00
+----------+-----------+-----------+-----------+-----------
+Good      |         2 |         6 |         2 |         10
+          |     10.00 |     30.00 |     10.00 |      50.00
+----------+-----------+-----------+-----------+-----------
+Total     |         4 |        10 |         6 |         20
+
+                                   Bivariate summary of woman's income and happiness
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : R_income
+
+                               N
+        R_happy              Obs              N        Minimum         Median        Maximum           Mean        Std Dev       Skewness       Kurtosis
+        ------------------------------------------------------------------------------------------------------------------------------------------------
+        Content                4              4       2060.000       2264.500       3153.000       2435.500        489.426          1.730          3.195
+        Happy                 10             10       2122.000       3751.500       5097.000       3674.600        954.247         -0.160         -1.131
+        VeryHappy              6              6       2183.000       3309.500       4461.000       3350.000        967.433          0.037         -2.212
+        ------------------------------------------------------------------------------------------------------------------------------------------------
+

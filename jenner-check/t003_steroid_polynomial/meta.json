@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_steroid_polynomial",
+  "source_file": "HW4.sas",
+  "source_blob_sha": "ab279b46fbb6d4345ebd32c0c58a63d6c55c5126",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Polynomial regression of steroid level on age plus age^2, with a do-loop-generated fitted curve overlaid on the raw scatter. Mock 25-row inline sample generated from the original assignment's own fitted coefficients."
+}

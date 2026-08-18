@@ -1,0 +1,118 @@
+                    The CORR Procedure
+          6 Variables:    fertility   agriculture   examination   education   catholic   InfantMortality
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+fertility              20  75.57150  11.66587  1511.43000  54.69000  98.33000
+agriculture            20  46.87500  24.62162   937.50000   7.00000  83.00000
+examination            20  19.55000  10.42838   391.00000   6.70000  33.50000
+education              20  12.69500   6.92079   253.90000   1.60000  22.40000
+catholic               20  48.95000  29.78121   979.00000   7.60000  98.80000
+InfantMortality        20  19.35000   3.81555   387.00000  11.70000  25.20000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            fertility  agriculture  examination  education  catholic  InfantMortality
+--------  --------  --------  --------  --------  --------  --------
+fertility   1.00000  -0.84041  -0.53901  -0.19867   0.57187   0.37166
+              .       <.0001    0.0142    0.4011    0.0084    0.1066
+agriculture  -0.84041   1.00000   0.50904   0.07839  -0.30628  -0.27532
+            <.0001      .       0.0219    0.7425    0.1891    0.2401
+examination  -0.53901   0.50904   1.00000   0.19542   0.07281  -0.08565
+            0.0142    0.0219      .       0.4090    0.7603    0.7196
+education  -0.19867   0.07839   0.19542   1.00000   0.16854   0.04619
+            0.4011    0.7425    0.4090      .       0.4775    0.8467
+catholic   0.57187  -0.30628   0.07281   0.16854   1.00000  -0.11382
+            0.0084    0.1891    0.7603    0.4775      .       0.6328
+InfantMortality   0.37166  -0.27532  -0.08565   0.04619  -0.11382   1.00000
+            0.1066    0.2401    0.7196    0.8467    0.6328      .
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   6      2531.97885    421.99648    102.01    <.0001
+Error                  13        53.78080      4.13698                    
+Corrected Total        19      2585.75966                                 
+
+Root MSE           2.03396    R-Square            0.9792
+Dependent Mean      75.57150    Adj R-Sq            0.9696
+Coeff Var          2.69144
+
+                          Parameter Estimates                          
+
+Variable               DF  Estimate  Standard Error   t Value  Pr > |t|
+---------------  --------  --------  --------------  --------  --------
+Intercept               1  65.85904         3.71716     17.72    <.0001
+agriculture             1  -0.19663         0.02612     -7.53    <.0001
+examination             1  -0.33869         0.05563     -6.09    <.0001
+education               1  -0.19048         0.12901     -1.48    0.1636
+catholic                1   0.26360         0.04068      6.48    <.0001
+InfantMortality         1   0.91263         0.13222      6.90    <.0001
+interact                1  -0.00396         0.00260     -1.53    0.1507
+
+                                                  The MEANS Procedure
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ catholic       20       7.600      42.150      98.800         48.950      29.781       0.292      -1.239
+ --------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable               N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ ---------------------------------------------------------------------------------------------------------------
+ agriculture           20       7.000      47.950      83.000         46.875      24.622       0.026      -1.156
+ examination           20       6.700      16.900      33.500         19.550      10.428       0.189      -1.655
+ InfantMortality       20      11.700      19.450      25.200         19.350       3.816      -0.579      -0.319
+ ---------------------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4      2415.57529    603.89382     53.23    <.0001
+Error                  15       170.18436     11.34562                    
+Corrected Total        19      2585.75966                                 
+
+Root MSE           3.36833    R-Square            0.9342
+Dependent Mean      75.57150    Adj R-Sq            0.9166
+Coeff Var          4.45714
+
+                                                                Parameter Estimates                                                                 
+
+Variable               DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation  95% Confidence Limits  95% Confidence Limits
+---------------  --------  --------  --------------  --------  --------  ---------  ------------------  ---------------------  ---------------------
+Intercept               1  66.96747         5.58615     11.99    <.0001          .                   .               55.06088               78.87407
+agriculture             1  -0.21396         0.04237     -5.05    0.0001    0.54868             1.82255               -0.30427               -0.12365
+examination             1  -0.35920         0.09048     -3.97    0.0012    0.67075             1.49087               -0.55205               -0.16636
+catholic                1   0.19127         0.02928      6.53    <.0001    0.78537             1.27329                0.12886                0.25368
+InfantMortality         1   0.84204         0.21777      3.87    0.0015    0.86489             1.15622                0.37787                1.30621
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: fertility                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5      2522.33159    504.46632    111.35    <.0001
+Error                  14        63.42806      4.53058                    
+Corrected Total        19      2585.75966                                 
+
+Root MSE           2.12851    R-Square            0.9755
+Dependent Mean      75.57150    Adj R-Sq            0.9667
+Coeff Var          2.81656
+
+                                         Parameter Estimates                                          
+
+Variable               DF  Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+---------------  --------  --------  --------------  --------  --------  ---------  ------------------
+Intercept               1  68.21424         3.53933     19.27    <.0001          .                   .
+agriculture             1  -0.20412         0.02685     -7.60    <.0001    0.54555             1.83301
+examination             1  -0.32615         0.05758     -5.66    <.0001    0.66136             1.51203
+education               1  -0.35591         0.07332     -4.85    0.0003    0.92610             1.07980
+catholic                1   0.20788         0.01882     11.05    <.0001    0.75940             1.31683
+InfantMortality         1   0.91184         0.13836      6.59    <.0001    0.85555             1.16884
+

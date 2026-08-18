@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_quiz_logistic",
+  "source_file": "HW8.sas",
+  "source_blob_sha": "6052b5dfa36f8459ee102518ba0af192f3da3750",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Three independent simple logistic regressions (one per quiz question) with odds-ratio/effect/ROC plots. Mock 30-student inline sample with balanced-ish binary outcomes for all three questions."
+}
