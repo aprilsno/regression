@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T17:52:24Z",
+  "_captured_run_id": "r_be1ac1cf2b514a829b6dc62b229e1500",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA glucose",
+    "NOTE: PROC CORR data=glucose",
+    "NOTE: PROC REG data=glucose"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

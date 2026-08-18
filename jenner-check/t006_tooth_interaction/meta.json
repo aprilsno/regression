@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_tooth_interaction",
+  "source_file": "HW7.sas",
+  "source_blob_sha": "8ffced777870440b75573c3dffcad819f76f6087",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Dummy-coded ANCOVA-style model (vc, dose, vc*dose interaction) on a guinea-pig tooth-growth design. Mock 36-row inline sample (2 supplement types x 3 doses x 6 reps) matches the original three-column layout."
+}

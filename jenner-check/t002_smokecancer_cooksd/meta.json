@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_smokecancer_cooksd",
+  "source_file": "HW3.sas",
+  "source_blob_sha": "83763e78ad2324bca8cef82e56082580972358b5",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Simple regression of lung-cancer rate on cigarette sales with a Cook's D outlier screen and log/reciprocal y-transforms. Mock 26-row (one per US state) inline sample with one injected outlier mirrors the original assignment's outlier discussion."
+}

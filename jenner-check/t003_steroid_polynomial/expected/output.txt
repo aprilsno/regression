@@ -1,0 +1,51 @@
+                                                  The MEANS Procedure
+
+ Variable        N     Minimum      Median     Maximum           Mean     Std Dev    Skewness    Kurtosis
+ --------------------------------------------------------------------------------------------------------
+ steroid        25       6.437      22.212      24.286         19.182       5.538      -1.096      -0.244
+ age            25       8.500      16.600      25.000         16.872       5.150       0.031      -1.117
+ --------------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       555.41527    555.41527     70.75    <.0001
+Error                  23       180.55439      7.85019                    
+Corrected Total        24       735.96965                                 
+
+Root MSE           2.80182    R-Square            0.7547
+Dependent Mean      19.18220    Adj R-Sq            0.7440
+Coeff Var         14.60635
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   3.42086         1.95580      1.75    0.0936
+age               1   0.93417         0.11106      8.41    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: steroid                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2       721.95341    360.97670    566.59    <.0001
+Error                  22        14.01625      0.63710                    
+Corrected Total        24       735.96965                                 
+
+Root MSE           0.79819    R-Square            0.9810
+Dependent Mean      19.18220    Adj R-Sq            0.9792
+Coeff Var          4.16108
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  -25.14132         1.85238    -13.57    <.0001
+age               1    4.63309         0.23096     20.06    <.0001
+age2              1   -0.10914         0.00675    -16.17    <.0001
+

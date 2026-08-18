@@ -1,0 +1,89 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: lung                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      1603.76647   1603.76647     12.20    0.0019
+Error                  24      3154.82462    131.45103                    
+Corrected Total        25      4758.59110                                 
+
+Root MSE          11.46521    R-Square            0.3370
+Dependent Mean      47.65962    Adj R-Sq            0.3094
+Coeff Var         24.05645
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   8.94190        11.31038      0.79    0.4369
+cig               1   1.84573         0.52842      3.49    0.0019
+
+
+  Obs   cig  blad   lung   kid  leuk        CD
+-----  ----  ----  -----  ----  ----  --------
+    6  16.8  3.23  90.34  1.54  5.91  0.853436
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: lung                                                
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1      2455.84907   2455.84907    138.35    <.0001
+Error                  23       408.26219     17.75053                    
+Corrected Total        24      2864.11126                                 
+
+Root MSE           4.21314    R-Square            0.8575
+Dependent Mean      45.95240    Adj R-Sq            0.8513
+Coeff Var          9.16848
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  -3.29920         4.27116     -0.77    0.4477
+cig               1   2.32934         0.19803     11.76    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: lung_ln                                               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         1.13018      1.13018     90.87    <.0001
+Error                  23         0.28607      0.01244                    
+Corrected Total        24         1.41625                                 
+
+Root MSE           0.11152    R-Square            0.7980
+Dependent Mean       3.79979    Adj R-Sq            0.7892
+Coeff Var          2.93503
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   2.74323         0.11306     24.26    <.0001
+cig               1   0.04997         0.00524      9.53    <.0001
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: lung_rcp                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00056      0.00056     58.94    <.0001
+Error                  23         0.00022      0.00001                    
+Corrected Total        24         0.00078                                 
+
+Root MSE           0.00309    R-Square            0.7193
+Dependent Mean       0.02302    Adj R-Sq            0.7071
+Coeff Var         13.39960
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.04656         0.00313     14.89    <.0001
+cig               1  -0.00111         0.00015     -7.68    <.0001
+

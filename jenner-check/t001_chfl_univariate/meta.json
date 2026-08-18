@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_chfl_univariate",
+  "source_file": "HW1.sas",
+  "source_blob_sha": "8dfeac64d33ad2261b30a66c1c7ed567924fefb0",
+  "source_commit": "21043c9a555673b0951a58a4ddfd143aaacf7854",
+  "notes": "Univariate/bivariate descriptives (PROC FREQ, UNIVARIATE, SGPLOT, CORR, MEANS) on a Chinese health & family life survey extract. Mock 20-row inline sample matches the original 10-column layout; ods rtf + external libname dropped."
+}
